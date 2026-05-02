@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+
+# Python virtual environments
+venv/
+.env/
+
+# Logs and temp files
+*.log
+query_logs.txt
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
